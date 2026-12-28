@@ -1,17 +1,14 @@
-CREAM S♡︎DA — COMPLETE SWEET PLANNER REDESIGN
+CREAM S♡︎DA — SWEET PLANNER REDESIGN V3
 
-Files:
+This version includes a full-screen animated intro before the homepage, with floating bows, stars, hearts and a paper-style welcome panel. Click OPEN MY PLANNER to animate into the site.
+
+Upload these files to the ROOT of the creamsoda-test GitHub repository:
 - index.html
 - customer-work.html
 - working-process.html
 - style.css
 - main.js
 
-Upload these files to the ROOT of your creamsoda-test GitHub repository.
-Keep your existing images/ folder from the original site and upload it to the same root.
-Do not upload this test version into your original production repository.
+Keep and upload the existing images/ folder from your original site to the same root. The images folder is not included in this ZIP because it was not available in the supplied files.
 
-IMPORTANT:
-The redesign changes the visual layout and styling while keeping the existing
-JavaScript interactions and element IDs/classes used by main.js.
-The images folder is not included because it was not present in the supplied source files.
+Do not upload this test version to the production repository.
