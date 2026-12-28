@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cream s♡︎da — Graphic Design" />
+  <title>Cream s♡︎da — Graphic Design</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* ขยายช่องรูปตัวอย่างงานเร่งให้เต็มความกว้างของการ์ด */
+    .urgent-level {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: stretch !important;
+      gap: 14px !important;
+    }
+
+    .urgent-image-slot {
+      position: relative !important;
+      display: block !important;
+      flex: none !important;
+      width: 100% !important;
+      max-width: none !important;
+      height: 230px !important;
+      min-height: 230px !important;
+      aspect-ratio: auto !important;
+      overflow: hidden !important;
+      border-radius: 16px !important;
+    }
+
+    .urgent-image-slot img {
+      display: block;
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-width: none !important;
+      object-fit: cover !important;
+      border-radius: inherit !important;
+    }
+
+    /* ซ่อนรูปที่ยังเป็น placeholder ??? แต่คงข้อความบอกตำแหน่งรูปไว้ */
+    .urgent-image-slot img[src="???"] {
+      display: none !important;
+    }
+
+    .urgent-image-slot span {
+      position: absolute !important;
+      inset: 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 100% !important;
+      height: 100% !important;
+      text-align: center !important;
+      border-radius: inherit !important;
+    }
+
+    .urgent-level-copy {
+      width: 100% !important;
+      min-width: 0 !important;
+    }
+
+    @media (max-width: 700px) {
+      .urgent-image-slot {
+        height: 200px !important;
+        min-height: 200px !important;
+      }
+    }
+  </style>
+
+
+  <style>
+    /* CUSTOMIZATION: จัดการ์ด 4 ใบให้เรียงเต็มแถว */
+    .custom-grid {
+      display: grid !important;
+      grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      width: 100% !important;
+      gap: 16px !important;
+    }
+
+    .custom-grid > .custom-card {
+      min-width: 0 !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    @media (max-width: 900px) {
+      .custom-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .custom-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+
+</head>
+<body>
+  <!-- ส่วนพื้นหลังดาว Animation -->
+  <div class="star-field" id="starField" aria-hidden="true"></div>
+
+
+  
+
+ <!-- ส่วนหัวเว็บไซต์และโลโก้ -->
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#home" aria-label="Cream s♡︎da Home">
+      <span class="brand-fallback">Cream <span>s♡︎da</span></span>
+    </a>
+
+      <!-- ส่วนเมนูนำทาง -->
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home">HOME</a><a href="customer-work.html">CUSTOMER WORK</a><a href="working-process.html">WORKING PROCESS</a>
+        <a href="#CreamSoda Design">CREAM SODA DESIGN</a>
+        <a href="#price">PRICE</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="queue-trigger" id="queueNoticeOpen" type="button" aria-label="ดูสถานะคิวจองงาน">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.5" y="5" width="17" height="16" rx="2.5"></rect>
+            <path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h2M14 13h2M8 17h2"></path>
+          </svg>
+          <span></span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ส่วน Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">CREATIVE GRAPHIC DESIGN STUDIO</p>
+          <h1>Cream <span>s♡︎da</span></h1>
+          <p class="hero-lead">
+            graphics for your<br class="desktop-only" />
+            special moments.
+          </p>
+          <p class="hero-text">
+            ออกแบบงานกราฟิก By Photoshop & illustrator
+            สำหรับงานพิมพ์ Merchandise และ Digital Graphic
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-booking-open>จองคิว commission</button>
+            <button class="btn btn-soft" type="button" id="howToBriefOpen">HOW TO BRIEF</button>
+            <a class="btn btn-soft" href="#CreamSoda Design">CREAM SODA DESIGN</a>
+          </div>
+
+          <div class="hero-notes">
+            <span>PRINT</span>
+            <i></i>
+            <span>MERCH</span>
+            <i></i>
+            <span>DIGITAL</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="mini-label">CREAM S♡︎DA</div>
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="hero-spark spark-a"></div>
+            <div class="hero-spark spark-b"></div>
+            <div class="hero-card-title">sweet<br /><strong>design</strong></div>
+            <div class="hero-card-caption">made with soft Heart<br />and a little sparkle.</div>
+            <div class="hero-card-stamp">2027<br /><span>design menu</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วนแนะนำร้านแบบสั้น -->
+    <section class="intro-strip">
+      <div class="container intro-strip-inner">
+        <p>DESIGN WITH A LITTLE DREAMINESS</p>
+        <span>simple / cute / carefully made</span>
+      </div>
+    </section>
+
+    <!-- ส่วน CreamSoda Design -->
+    <section class="section section-tinted" id="CreamSoda Design">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SELECTED CATEGORIES</p>
+            <h2>CreamSoda Design</h2>
+          </div>
+          <p class="section-description">ตัวอย่างงานออกแบบ และสไตล์งานดีไซน์</p>
+          <a class="btn btn-small btn-outline" href="customer-work.html">งานจริงจากลูกค้า</a>
+        </div>
+
+        <!-- PRINT & PAPER GOODS -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number">01</span>
+            <div>
+              <h3>PRINT &amp; PAPER GOODS</h3>
+              <p>งานพิมพ์และกระดาษสำหรับ Giveaway / Split Production / Donation Project</p>
+            </div>
+          </div>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-placeholder">
+  <img src="images/postcard.jpg" alt="Postcard">
+</div>
+              <div class="work-info"><div class="work-title"><h4>Postcard</h4><span>PRICE 100-250</span></div><p class="work-sizes"><span>SIZE</span> 4 × 6 in | A6 | 5 × 7 in</p><button class="style-view-btn" type="button" data-style-name="Postcard">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/photocard.jpg" alt="Photocard" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Photocard</h4><span>PRICE 80-250</span></div><p class="work-sizes"><span>SIZE</span> 55 × 85 mm ขนาดปกติ | 54 × 86 mm | 2.5 × 3.5 in ขนาดเหมาะกับการ์ดเกม</p><button class="style-view-btn" type="button" data-style-name="Photocard">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/poster.jpg" alt="Poster" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Poster</h4><span>PRICE 200+</span></div><p class="work-sizes"><span>SIZE</span> A4 | A3 | A2</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/slogan.jpg" alt="Slogan" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Slogan</h4><span>PRICE 150-200</span></div><p class="work-sizes"><span>SIZE</span> 10 × 20 cm | 30 × 60 cm | 70 × 180 cm</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/sticker sheet.jpg" alt="Sticker Sheet" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Sticker Sheet</h4><span>PRICE 100-250</span></div><p class="work-sizes"><span>SIZE</span> A6 | A5 | Custom size</p><button class="style-view-btn" type="button" data-style-name="Sticker Sheet">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/sticker diecut.jpg" alt="Sticker Die-cut" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Sticker Die-cut</h4><span>PRICE 60-80</span></div><p class="work-sizes"><span>SIZE</span> 5 × 5 cm | 7 × 7 cm | Custom size</p><button class="style-view-btn" type="button" data-style-name="Sticker Die-cut">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/Other-Paper-Goods.jpg" alt="Other Paper Goods" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Other Paper Goods</h4><span>PRICE สอบถามราคา</span></div><p class="work-sizes"><span>SIZE</span> ระบุขนาดตามสินค้า | ตาม Template | Custom size</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- MERCHANDISE & PACKAGING -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number pink">02</span>
+            <div>
+              <h3>MERCHANDISE &amp; PACKAGING</h3>
+              <p>งาน Merchandise และ Packaging Giveaway / Split Production / Donation Project</p>
+            </div>
+          </div>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/cup_sleeve.jpg" alt="Cup Sleeve" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Cup Sleeve</h4><span>PRICE 120-250</span></div><p class="work-sizes"><span>SIZE</span>ตามแบบโรงพิมพ์</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/paperbag.jpg" alt="Paper Bag" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Paper Bag</h4><span>PRICE 180-250</span></div><p class="work-sizes"><span>SIZE</span> 10 × 15 × 21 cm | 12 × 18 × 24 cm | 15 × 20 × 25 cm (กว้าง × สูง × ข้าง)</p><button class="style-view-btn" type="button" data-style-name="Paper Bag">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/ecobag.jpg" alt="Eco Bag" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Eco Bag</h4><span>PRICE 250-350</span></div><p class="work-sizes"><span>SIZE</span>ระบุขนาดตามสินค้า | ตาม Template | Custom size</p><button class="style-view-btn" type="button" data-style-name="Eco Bag">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/uchiwa.jpg" alt="Uchiwa" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Uchiwa</h4><span>PRICE 150</span></div><p class="work-sizes"><span>SIZE</span>10 × 10 cm | 30 × 30 cm </p><button class="style-view-btn" type="button" data-style-name="Uchiwa">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/cardholder.jpg" alt="Card Holder" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Card Holder</h4><span>PRICE 100-180</span></div><p class="work-sizes"><span>SIZE</span> ระบุขนาดตามสินค้า | ตาม Template | Custom size</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/lanyard.jpg" alt="Lanyard" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Lanyard</h4><span>PRICE 100-180</span></div><p class="work-sizes"><span>SIZE</span> ระบุขนาดตามสินค้า | ตาม Template | Custom size</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/Brooch.jpg" alt="Brooch" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Brooch</h4><span>PRICE 60-80</span></div><p class="work-sizes"><span>SIZE</span> ระบุขนาดตามสินค้า | ตาม Template | Custom size</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/Keyring.jpg" alt="Keyring" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Keyring</h4><span>PRICE 60-80</span></div><p class="work-sizes"><span>SIZE</span> ระบุขนาดตามสินค้า | ตาม Template | Custom size</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+             <article class="work-card">
+              <div class="work-placeholder"><img src="images/OtherMerchandise.jpg" alt="Other Merchandise" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Other Merchandise</h4><span>สอบถามราคา</span></div><p class="work-sizes"><span>SIZE</span> ระบุขนาดตามสินค้า | ตาม Template | Custom size</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- DIGITAL GRAPHIC -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number yellow">03</span>
+            <div>
+              <h3>DIGITAL GRAPHIC</h3>
+              <p>งานกราฟิกสำหรับ Social Media / Event / Screen</p>
+            </div>
+          </div>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/header-cover.jpg" alt="Header / Cover" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Header / Cover</h4><span>PRICE 250+</span></div><p class="work-sizes"><span>SIZE</span> 1500 × 500 px | 1920 × 600 px | 1080 × 1080 px</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/LED-Screen.jpg" alt="LED Screen" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>LED Screen</h4><span>PRICE 450+</span></div><p class="work-sizes"><span>SIZE</span> 1920 × 1080 px | 3840 × 1080 px | ตามสเปกจอ</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/Preview.jpg" alt="Preview" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Preview</h4><span>PRICE 100+</span></div><p class="work-sizes"><span>SIZE</span> 2000 × 2000 px | 2000 × 3000 px | 3000 × 2000 px</p><button class="style-view-btn" type="button" data-style-name="Preview">VIEW STYLE</button></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder"><img src="images/other-digital-graphic.jpg" alt="Other Digital Graphic" loading="lazy"></div>
+              <div class="work-info"><div class="work-title"><h4>Other Digital Graphic</h4><span>PRICE สอบถามราคา</span></div><p class="work-sizes"><span>SIZE</span> 1080 × 1080 px | 1920 × 1080 px | Custom size</p><!--<button class="style-view-btn" type="button" data-style-name="Poster">VIEW STYLE</button>--></div>
+            </article>
+              
+          </div>
+        </div>
+
+        <!-- หมายเหตุเพิ่มเติม: รูปแบบสไตล์งาน -->
+        <div class="custom-notes">
+          <p><b>รูปแบบสไตล์งาน</b></p>
+          <p>ทุกสไตล์ที่แสดงบนเว็บไซต์เป็นเพียงสไตล์เบื้องต้นนะคะ สามารถนำไปปรับใช้กับงานได้ทุกประเภท หากสนใจสไตล์ไหนเป็นพิเศษ สามารถสอบถามหรือปรึกษาทางร้านก่อนได้เลยค่ะ ♡</p>
+        </div>
+
+        <!-- CUSTOMIZATION -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number mint">04</span>
+            <div>
+              <h3>CUSTOMIZATION</h3>
+              <p><small>ตัวอย่างงานปรับแต่งและบริการเสริม · บวกเพิ่มจากราคาออกแบบ · สอบถามรายละเอียดเพิ่มเติมได้ค่ะ</small></p>
+            </div>
+          </div>
+          <div class="custom-grid">
+            <div class="custom-card"><strong>01</strong><span>เปลี่ยนสี เปลี่ยนรูปภาพ เปลี่ยนข้อความ</span><small>DESIGN ADJUSTMENT · ภายในคอนเซ็ปต์เดิม · จะได้รับทุกไฟล์ที่เปลี่ยนนะคะ</small><b class="custom-price">20-50 ฿ / งาน</b></div>
+            <div class="custom-card"><strong>02</strong><span>ปรับขนาด</span><small>Resize the design</small><b class="custom-price">20-80 ฿ / งาน</b></div>
+            <div class="custom-card"><strong>03</strong><span>วาดเพิ่มคาแรคเตอร์</span><small>คน · สัตว์ · ขนม / รับไฟล์วาดแยก</small><b class="custom-price">20–80 ฿ บาท / คาแรคเตอร์</b><button class="character-view-btn" type="button" id="characterGalleryOpen">ดูตัวอย่างงานวาด ♡</button></div>
+            <div class="custom-card"><strong>04</strong><span>บริการปรับแต่งอื่น ๆ</span><small>OTHER CUSTOMIZATION · งานเพิ่มเติมนอกเหนือจากรายการข้างต้น สามารถสอบถามรายละเอียดก่อนได้ค่ะ</small><b class="custom-price">สอบถามราคา</b></div>
+          </div>
+          <!-- ขอบเขตงาน -->
+          <div class="custom-notes">
+            <p><b>ขอบเขตการใช้งาน</b></p>
+            <p>• ใช้ส่วนตัว / GiveAway <b>ราคาปกติ</b></p>
+            <p>• งานหารผลิต / จัดคาเฟ่ / โดเนท <b>+100 บาท</b></p>
+            <p>• ผลิตเพื่อจำหน่ายเชิงพาณิชย์ / ของแถมพรีออเดอร์ / ร้านค้า <b>2 เท่า (×2)</b></p>
+          </div>
+
+          <!-- หมายเหตุเพิ่มเติม -->
+          <div class="custom-notes">
+            <p><b>หมายเหตุเพิ่มเติม</b></p>
+            <p>สามารถแจ้งแก้ไขงานได้ไม่จำกัดจำนวนครั้ง จนกว่างานจะเสร็จเรียบร้อยหรือจนกว่าจะผลิตงานได้ ป้องกันข้อผิดพลาดในขั้นตอนการผลิต♡</p>
+            <p></p>
+          </div>
+
+          <!-- งานเร่ง -->
+          <div class="urgent-note">
+            <div class="urgent-title">
+              <span class="urgent-heart">♥</span>
+              <strong>งานเร่ง</strong>
+            </div>
+            <div class="urgent-price">+ 20 – 80 บาท / งาน</div>
+            <p><b>แจ้งก่อนจองคิวนะคะ</b> เพื่อให้เค้าตรวจสอบคิวและระยะเวลาการทำงานก่อนค่ะ</p>
+            <p><small>(ประเมินตามขนาด ความซับซ้อน และระยะเวลาที่ต้องการ)</small></p>
+
+            <div class="urgent-levels">
+              <article class="urgent-level">
+                <div class="urgent-image-slot"><img src="images/งานเร่ง1.jpg" alt="ตัวอย่างงานเร่งชิ้นเล็ก"><span>ใส่รูปงานชิ้นเล็ก<br><small>???</small></span></div>
+                <div class="urgent-level-copy">
+                  <b>★ +20 บาท — งานชิ้นเล็ก</b>
+                  <span>เช่น กระจก, เข็มกลัด, สติกเกอร์ไดคัท 100% และอื่น ๆ สอบถาม DM</span>
+                </div>
+              </article>
+
+              <article class="urgent-level">
+                <div class="urgent-image-slot"><img src="images/งานเร่ง2.jpg" alt="ตัวอย่างงานเร่งขนาดกลาง"><span>ใส่รูปงานขนาดกลาง<br><small>???</small></span></div>
+                <div class="urgent-level-copy">
+                  <b>★ +50 บาท — งานขนาดกลาง</b>
+                  <span>เช่น Photocard, Postcard, Slogan, Sticker Sheet, Preview และอื่น ๆ สอบถาม DM</span>
+                </div>
+              </article>
+
+              <article class="urgent-level">
+                <div class="urgent-image-slot"><img src="images/งานเร่ง3.jpg" alt="ตัวอย่างงานเร่งขนาดใหญ่"><span>ใส่รูปงานขนาดใหญ่<br><small>???</small></span></div>
+                <div class="urgent-level-copy">
+                  <b>★ +80 บาท — งานขนาดใหญ่ / รายละเอียดเยอะ</b>
+                  <span>เช่น Paper Bag 4 ด้าน, Cup Sleeve, Poster หรือชิ้นงานที่มีพื้นที่ออกแบบและรายละเอียดมากกว่างานทั่วไปและอื่น ๆ สอบถาม DM</span>
+                </div>
+              </article>
+            </div>
+            <p class="urgent-bulk">หากสั่งหลายงาน ทางร้านสามารถคิด <b>ราคาเหมางานเร่ง</b> ให้ได้ค่ะ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- รายละเอียดการทำงาน / ข้อชี้แจง -->
+    <section class="section section-tinted work-details-section" id="work-details">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PLEASE READ BEFORE BOOKING</p>
+            <h2>Work Details</h2>
+          </div>
+          <p class="section-description">รายละเอียดการทำงาน</p>
+        </div>
+        <div class="work-details-grid">
+          <article class="work-detail-card"><span class="work-detail-number">01</span><h3>การเก็บรักษาไฟล์หลังส่งมอบงาน</h3><p>เค้าจะเก็บไฟล์งานไว้ให้เป็น<b>ระยะเวลา 3 เดือนหลัง</b>จากส่งมอบงานน้า หากลูกค้าต้องการแก้ไขหรือขอไฟล์เพิ่มเติมภายในระยะเวลานี้ สามารถติดต่อทางร้านได้เลยค่ะ เมื่อครบกำหนด 3 เดือน ทางร้านอาจไม่มีไฟล์สำรองให้แล้ว แนะนำให้ดาวน์โหลดและเก็บไฟล์สำรองไว้ด้วยนะคะ ♡</p></article>
+          <article class="work-detail-card"><span class="work-detail-number">02</span><h3>การส่งมอบไฟล์</h3><p>ทางร้านสามารถส่งมอบไฟล์งานได้หลากหลายรูปแบบตามที่ลูกค้าต้องการ ยกเว้นไฟล์ที่แยกเลเยอร์นะคะ ♡</p></article>
+          <article class="work-detail-card"><span class="work-detail-number">03</span><h3>การแก้ไขงาน</h3><p>สามารถแจ้งแก้ไขได้เต็มที่เลยนะคะ ทางร้านยินดีปรับแก้ทุกส่วนของงาน ไม่ว่าจะเป็นสี ข้อความ การจัดวาง หรือรายละเอียดต่าง ๆ จนกว่าจะถูกใจค่ะ ♡ สามารถแก้ไขได้ไม่จำกัดครั้ง ภายใต้คอนเซ็ปต์เดิมหากมีการเปลี่ยนใหม่ทั้งหมด จะคิดเป็น 2 งาน</p></article>
+          <article class="work-detail-card"><span class="work-detail-number">04</span><h3>การใช้งาน</h3><p><b>ต้องแจ้งวัตถุประสงค์การใช้งานของทุกงานที่สั่ง</b> ตั้งแต่ตอนบรีฟนะคะ ไม่ว่าจะเป็นงานส่วนตัว แฟนโปรเจกต์ หรืองานผลิต/จำหน่าย รวมไปถึงร้านค้าและพรีวิว เนื่องจากอาจมีเงื่อนไขและค่าบริการที่แตกต่างกันค่ะ ♡</p></article>
+          <article class="work-detail-card"><span class="work-detail-number">05</span><h3>การส่งบรีฟ</h3><p>กรุณาส่งรายละเอียดให้ครบถ้วนก่อนเริ่มงาน โดยเฉพาะ <b>ประเภทงาน ขนาด จำนวน รูปภาพ ข้อความ Reference และกำหนดส่ง</b> เพื่อให้ประเมินราคาและระยะเวลาการทำงานได้แม่นยำค่ะ</p></article>
+          <article class="work-detail-card"><span class="work-detail-number">06</span><h3>การจองคิวล่วงหน้า</h3><p>สามารถจองคิวล่วงหน้าไว้ก่อนได้ แม้ยังไม่พร้อมส่งบรีฟ โดยแจ้งประเภทงาน จำนวน และวันที่ต้องการใช้หรือรับงานไว้ก่อนค่ะ จากนั้นส่งบรีฟ รูปภาพ และ Reference ให้ครบ <b>อย่างน้อย 7 วันก่อนวันใช้งาน</b> ถ้าส่งบรีฟช้าจะไม่รับประกันว่าจะทำทันน้า</p></article>
+          
+        </div>
+
+        <div class="process-link-card"><div><p class="eyebrow">FROM BOOKING TO DELIVERY</p><h3>Working Process</h3><p>ดูขั้นตอนการทำงานตั้งแต่จองคิวจนถึงส่งมอบงาน</p></div><a class="btn btn-primary" href="working-process.html">VIEW PROCESS</a></div>
+      </div>
+    </section>
+
+    <!-- ส่วน Price -->
+    <section class="section" id="price">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CREATIVE MENU</p>
+            <h2>Price</h2>
+          </div>
+          <p class="section-description">
+            ราคา 2027 
+          </p>
+        </div>
+
+        <div class="price-board">
+          <div class="price-board-top">
+            <div>
+              <span class="tiny-label">CREAM S♡︎DA</span>
+              <h3>DESIGN MENU <span>2027</span></h3>
+            </div>
+            <div class="price-note">PLEASE CHECK DETAILS<br />ราคาออกแบบ ไม่รวมการ CUSTOMIZATION และงานเร่ง</div>
+          </div>
+
+          <!-- ตารางราคากลุ่ม PRINT -->
+          <div class="price-group">
+            <div class="price-group-title">
+              <span>PRINT &amp; PAPER GOODS</span>
+              <small>1 SIDE / 2 SIDE</small>
+            </div>
+            <div class="price-row"><span>Postcard</span><b>100+ / 250</b></div>
+            <div class="price-row"><span>Photocard</span><b>80+ / 250</b></div>
+            <div class="price-row"><span>Poster</span><b>200 / —</b></div>
+            <div class="price-row"><span>Slogan</span><b>150 / 220</b></div>
+            <div class="price-row"><span>Sticker A6</span><b>100+ / —</b></div>
+            <div class="price-row"><span>Sticker Die-cut</span><b>60+ / —</b></div>
+            <div class="price-row"><span>Other Paper Goods</span><b>สอบถามราคา</b></div>
+          </div>
+
+          <!-- ตารางราคากลุ่ม MERCH -->
+          <div class="price-group">
+            <div class="price-group-title">
+              <span>MERCHANDISE &amp; PACKAGING</span>
+              <small>PRICE</small>
+            </div>
+            <div class="price-row"><span>Cup Sleeve</span><b>120-250</b></div>
+            <div class="price-row"><span>Paper Bag</span><b>180+ / 250</b></div>
+            <div class="price-row"><span>Eco Bag</span><b>250+ / 350</b></div>
+            <div class="price-row"><span>Uchiwa 2 side</span><b>150</b></div>
+            <div class="price-row"><span>Card Holder</span><b>100-180</b></div>
+            <div class="price-row"><span>lanyard</span><b>100-180</b></div>
+            <div class="price-row"><span>Brooch</span><b>60-80</b></div>
+            <div class="price-row"><span>Keyring</span><b>60-80</b></div>
+            <div class="price-row"><span>Other Merchandise</span><b>สอบถามราคา</b></div>
+          </div>
+
+          <!-- ตารางราคากลุ่ม DIGITAL -->
+          <div class="price-group">
+            <div class="price-group-title">
+              <span>DIGITAL GRAPHIC</span>
+              <small>PRICE</small>
+            </div>
+            <div class="price-row"><span>Header / Cover</span><b>250+</b></div>
+            <div class="price-row"><span>LED Screen</span><b>450+</b></div>
+            <div class="price-row"><span>Preview</span><b>100+</b></div>
+            <div class="price-row"><span>Other Digital Graphic</span><b>สอบถามราคา</b></div>
+          </div>
+
+          <div class="price-board-bottom">
+            <span>Additional customization can be discussed before booking.</span>
+            <button class="btn btn-primary" data-booking-open>จองคิว commission</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วน About -->
+    <section class="section section-tinted" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>Made to feel<br /><span>soft &amp; special.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Cream s♡︎da ยินดีมากๆ ที่ได้เป็นส่วนหนึ่งในการสร้างสรรค์ผลงานน่ารัก ๆ ให้กับแฟนคลับทุกด้อมเลยนะคะ ♡ 
+            ขอบคุณทุกคนที่ไว้วางใจให้เค้าได้ดูแลผลงานของทุกคนดลยนะคะ
+            
+            หากมีข้อผิดพลาดหรือส่วนไหนที่ทางร้านยังทำได้ไม่ดีพอ ต้องขออภัยไว้ ณ ที่นี้ด้วยนะคะ 
+            ฝากเอ็นดูและสนับสนุน Cream s♡︎da ด้วยน้า ขอบคุณมาก ๆ เลยค่ะ ♡
+          </p>
+          <p>
+            สัญญาว่าจะสร้างสรรค์งานใหม่ๆ ♡ และไม่เหมือนใครให้กับทุกคนเลยค่ะ
+          </p>
+          <div class="about-tags">
+            <span>PASTEL</span>
+            <span>CUTE</span>
+            <span>DREAMY</span>
+            <span>IDOL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วน Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">LET'S MAKE SOMETHING CUTE</p>
+            <h2>Contact</h2>
+            <p class="contact-lead">ช่องทางติดต่อสามารถแก้ไขข้อมูลได้ในไฟล์ HTML</p>
+          </div>
+
+          <div class="contact-list">
+            <a href="#" class="contact-item"><span>INSTAGRAM</span><strong>@yourusername</strong></a>
+            <a href="https://x.com/immycreamsoda" class="contact-item" target="_blank" rel="noopener noreferrer"><span>TWITTER / X ↗</span><strong>@immycreamsoda</strong></a>
+            <a href="#" class="contact-item"><span>EMAIL</span><strong>your@email.com</strong></a>
+          </div>
+
+          <button class="btn btn-primary" data-booking-open>จองคิว commission</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ส่วน Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Cream s♡︎da</span>
+      <span>GRAPHIC DESIGN STUDIO</span>
+      <span>© 2027</span>
+    </div>
+  </footer>
+
+  <!-- HOW TO BRIEF : ตัวอย่างการส่งบรีฟใน DM -->
+  <div class="modal-backdrop howto-modal-backdrop" id="howToBriefModal" aria-hidden="true">
+    <section class="howto-modal" role="dialog" aria-modal="true" aria-labelledby="howToBriefTitle">
+      <button class="modal-close" id="howToBriefClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+
+      <div class="howto-header">
+        <p class="eyebrow">HOW TO BRIEF</p>
+        <h2 id="howToBriefTitle">วิธีส่งบรีฟเบื้องต้น</h2>
+        <p>ตัวอย่างการบรีฟงานสามารถส่งผ่าน DM ได้เลยน้า **เป็นแค่ตัวอย่างเบื้องต้นเท่านั้นนะค้าบ สามารส่งได้ทุกแบบเลย pdf ,วาดร่างเอง ขอแค่รายละเอียดครบพอค้าบ** </p>
+      </div>
+
+      <div class="howto-chat">
+        <div class="chat-profile">
+          <div class="chat-avatar customer-avatar">♡</div>
+          <div>
+            <strong>pudding_pink♡</strong>
+            <span>Customer · ส่งข้อความถึงร้าน</span>
+          </div>
+          <i class="chat-online"></i>
+        </div>
+
+        <div class="chat-date">TODAY · 14:32</div>
+
+        <!-- 01 ลูกค้าสอบถามคิว -->
+        <div class="chat-row customer-row">
+          <div class="chat-avatar mini-avatar customer-avatar">♡</div>
+          <div class="chat-side">
+            <span class="chat-name">pudding_pink♡</span>
+            <div class="chat-bubble customer">
+              <b>สวัสดีค่ะ คิวว่างม้ายยยยคะ ♡</b>
+            </div>
+            <small class="chat-time">14:32 · Seen</small>
+          </div>
+        </div>
+
+        <!-- 02 ร้านสอบถามประเภทงาน -->
+        <div class="chat-row shop-row">
+          <div class="chat-side">
+            <span class="chat-name">Cream s♡︎da</span>
+            <div class="chat-bubble shop">
+              <b>ว่างค้าบ รอ 5-7 วันน้าาา ♡</b>
+              <span>สนใจออกแบบอะไรดีเอ่ยย ส่งรายละเอียดไว้ให้เค้าได้เลยน้า ถ้ามีภาพตัวอย่างหรือแบบร่าง สามารถส่งมาให้ดูก่อนได้เลยน้า</span>
+            </div>
+            <small class="chat-time">14:33</small>
+          </div>
+          <div class="chat-avatar mini-avatar shop-avatar">C</div>
+        </div>
+
+        <!-- 03 ลูกค้าส่งรายละเอียดบรีฟ -->
+        <div class="chat-row customer-row">
+          <div class="chat-avatar mini-avatar customer-avatar">♡</div>
+          <div class="chat-side">
+            <span class="chat-name">pudding_pink♡</span>
+            <div class="chat-bubble customer">
+              <b>ได้ค้าบบ รอได้ ขอส่งรายละเอียดให้นะค้าบบ</b>
+              <span>
+                ประเภทงาน : Photocard หน้า-หลัง<br>
+                จำนวน : 1 แบบ<br>
+                ขนาด : 55 × 85 mm<br>
+                โทนสี : ชมพู / ฟ้า / เหลือง<br>
+                ข้อความ : ด้านหน้า “anton 0321 2004” / ด้านหลัง “anton”<br>
+                รายละเอียด : อยากได้งานน่ารัก ๆ และมีคาแรคเตอร์น้องหมาโกลเด้นหน้าดื้อๆ นิดนึง อยู่ในงานด้วยยย<br>
+                การใช้งาน : ใช้สำหรับหารผลิต
+              </span>
+            </div>
+            <small class="chat-time">14:34 · Seen</small>
+          </div>
+        </div>
+
+        <!-- 04 ลูกค้าแนบไฟล์ประกอบ -->
+        <div class="chat-row customer-row">
+          <div class="chat-avatar mini-avatar customer-avatar">♡</div>
+          <div class="chat-side">
+            <span class="chat-name">pudding_pink♡</span>
+            <div class="chat-bubble customer">
+              <b></b>
+              <span>รูปภาพและตัวอย่างสไตล์ที่ชอบอยู่ในลิงก์ Google Drive ค่ะ ส่วน Template เป็นไฟล์จากโรงพิมพ์คนะคะ</span>
+            </div>
+            <div class="chat-attachment chat-link">
+              <span class="attachment-icon">↗</span>
+              <div>
+                <b>Google Drive</b>
+                <small>Reference · รูปภาพประกอบ</small>
+              </div>
+            </div>
+            <div class="chat-attachment chat-file">
+              <span class="attachment-icon">♡</span>
+              <div>
+                <b>Photocard_Template.psd</b>
+                <small>Print Template · 55 × 85 mm</small>
+              </div>
+            </div>
+            <small class="chat-time">14:35 · Seen</small>
+          </div>
+        </div>
+
+        <!-- 05 ร้านตรวจสอบข้อมูลและแจ้งประเมินราคา -->
+        <div class="chat-row shop-row">
+          <div class="chat-side">
+            <span class="chat-name">Cream s♡︎da</span>
+            <div class="chat-bubble shop">
+              <b>อะเงงง รายละเอียดโอเคแล้วน้าา ♡</b>
+              <span>
+                ขอแจ้งยอดให้นะค้าบบ<br>
+                การ์ด หน้า-หลัง 100<br>
+                วาดคาแรคเตอร์ +20<br>
+                ใช้หารผลิต +100<br>
+                ทั้งหมด 270 นะค้าบ ใกล้ๆ เค้ามาแปะเลขบัญชีในการโอนให้อีกทีน้า ขอบคุณมากค้าบ<br>
+              </span>
+            </div>
+            <small class="chat-time">14:36</small>
+          </div>
+          <div class="chat-avatar mini-avatar shop-avatar">C</div>
+        </div>
+
+        <div class="brief-template">
+          <div class="brief-template-head">
+            <span>✦</span>
+            <b>BRIEF TEMPLATE</b>
+            <button class="copy-template-btn" type="button" id="copyBriefTemplate">คัดลอก TEMPLATE</button>
+          </div>
+          <p>คัดลอกแบบฟอร์มนี้แล้วเติมข้อมูลส่งทาง DM ได้เลยน้า สามารถแนบรูปในแชท / ส่งเป็นลิงก์ Google Drive ก็ได้ หากมีไฟล์ Template จากโรงพิมพ์แนบมาได้เลย ห้ามลืมเปิดสิทธิ์ให้เข้าถึงไฟล์ให้เค้าน้าา</p>
+          <div class="template-text" id="briefTemplateText">ประเภทงาน :
+จำนวน :
+ขนาด :
+โทนสี :
+ข้อความ :
+รายละเอียด :
+การใช้งาน :</div>
+        </div>
+
+        <div class="howto-tip">
+          <span>♥</span>
+          <p><b>สำคัญ :</b> ข้อมูลขนาดงาน เทมเพรท ส่วนใหญ่อยู่ที่ร้านผลิตน้า ติดต่อร้านผลิตก่อนติดต่อเค้าได้เลยนะคั้บ ป้องกันการผิดพลาดน้าา หากยังไม่มี Template สามารถแจ้งไว้ก่อนได้นะค้าบ</p>
+        </div>
+      </div>
+
+      <button class="btn btn-primary howto-close-btn" type="button" id="howToBriefDone">เข้าใจแล้ว ♡</button>
+    </section>
+  </div>
+
+  <!-- CHARACTER GALLERY -->
+  <div class="modal-backdrop character-modal-backdrop" id="characterGalleryModal" aria-hidden="true">
+    <section class="character-modal" role="dialog" aria-modal="true" aria-labelledby="characterGalleryTitle">
+      <button class="modal-close" id="characterGalleryClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+      <p class="eyebrow">CUSTOM CHARACTER</p>
+      <h2 id="characterGalleryTitle">Character Drawing</h2>
+      <p class="character-modal-intro">ตัวอย่างประเภทคาแรคเตอร์ที่สามารถวาดเพิ่มเติมในงานออกแบบได้ค่ะ ♡</p>
+      <div class="character-gallery">
+        <article class="character-sample character-person"><div class="character-art" aria-hidden="true">???</div><b>PERSON</b><span>คน / Idol / OC</span></article>
+        <article class="character-sample character-animal"><div class="character-art" aria-hidden="true">???</div><b>ANIMAL</b><span>สัตว์เลี้ยง / Mascot</span></article>
+        <article class="character-sample character-dessert"><div class="character-art" aria-hidden="true">???</div><b>DESSERT</b><span>ขนม / Food character</span></article>
+      </div>
+      <p class="character-modal-note">สามารถส่งภาพอ้างอิงหรือแจ้งคาแรคเตอร์ที่ต้องการได้เลยนะคะ ราคาเริ่มต้น 20–80 บาท / คาแรคเตอร์ ขึ้นอยู่กับรายละเอียดค่ะ</p>
+      <button class="btn btn-primary character-done-btn" id="characterGalleryDone" type="button">เข้าใจแล้ว ♡</button>
+    </section>
+  </div>
+
+  <!-- STYLE PREVIEW : รูปภาพซ้าย / คำอธิบายขวา -->
+  <div class="modal-backdrop style-modal-backdrop" id="styleModal" aria-hidden="true">
+    <section class="style-viewer" role="dialog" aria-modal="true" aria-labelledby="styleModalTitle">
+      <button class="modal-close style-modal-close" id="styleModalClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+
+      <header class="style-viewer-header">
+        <div>
+          <p class="eyebrow">CREAM S♡︎DA Design</p>
+          <h2 id="styleModalTitle">POSTCARD</h2>
+        </div>
+        <span class="style-viewer-label">STYLE COLLECTION</span>
+      </header>
+
+      <div class="style-slide">
+        <div class="style-slide-image" id="styleSlideImage">
+          <div class="style-image-fallback" id="styleImageFallback">
+            <span>✦</span>
+            <strong id="styleFallbackTitle">STYLE PREVIEW</strong>
+            <small>ใส่รูปผลงานของคุณได้ใน main.js</small>
+          </div>
+        </div>
+
+        <div class="style-slide-copy">
+          <p class="style-slide-kicker" id="styleSlideKicker">STYLE 01</p>
+          <h3 id="styleSlideName">Pastel Kawaii</h3>
+          <p class="style-slide-tags" id="styleSlideTags">SWEET · CUTE · PASTEL</p>
+          <p class="style-slide-description" id="styleModalDescription">
+            คำอธิบายแนวทางการออกแบบจะแสดงตรงนี้
+          </p>
+        </div>
+      </div>
+
+      <footer class="style-viewer-footer">
+        <button class="style-arrow" id="stylePrev" type="button" aria-label="สไตล์ก่อนหน้า">‹</button>
+        <div class="style-pagination">
+          <strong id="styleCounter">01 / 04</strong>
+          <div class="style-progress" id="styleProgress" aria-label="เลือกสไตล์">
+          </div>
+        </div>
+        <button class="style-arrow" id="styleNext" type="button" aria-label="สไตล์ถัดไป">›</button>
+      </footer>
+    </section>
+  </div>
+
+  <!-- Popup เช็กคิว: คง backdrop และ ID เดิมเพื่อให้ปุ่มเปิดทำงาน -->
+  <div class="queue-popup-backdrop" id="queueNoticeModal" aria-hidden="true">
+    <section class="queue-popup" role="dialog" aria-modal="true" aria-labelledby="queuePopupTitle">
+      <button class="queue-popup-close" id="queueNoticeClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+      <div class="queue-popup-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="m9 15 2 2 4-4"/>
+        </svg>
+      </div>
+      <p class="eyebrow">CREAM S♡DA · LIVE UPDATE</p>
+      <div class="queue-status-wrap"><span class="queue-status-dot"></span><span class="queue-popup-status" id="queue-status">CHECKING QUEUE...</span></div>
+      <div class="queue-popup-dates">
+        <div class="queue-timeline-item"><span class="queue-timeline-icon">♡</span><div><p>BOOKING DATE</p><strong id="booking-date">--</strong><small>Your booking day</small></div></div>
+        <div class="queue-timeline-line"></div>
+        <div class="queue-timeline-item"><span class="queue-timeline-icon">✦</span><div><p>ESTIMATED DELIVERY</p><strong id="delivery-date">--</strong><small>Estimated 7 days after booking</small></div></div>
+      </div>
+      <div class="queue-important-update" id="queue-important-update-card" hidden>
+        <p id="queue-important-update"></p>
+      </div>
+      <p class="queue-popup-error" aria-live="polite"></p>
+      <div class="queue-popup-notice"><strong>♡ A LITTLE NOTE</strong><p id="queue-message">ช่วงนี้คิวค่อนข้างเยอะน้าา อาจใช้เวลาทำงานตามระยะเวลาที่แจ้งไว้ รบกวนเผื่อเวลาก่อนนำงานไปใช้งานด้วยนะคะ ขอบคุณที่รอและสนับสนุนกันเสมอเลย!</p></div>
+      <button type="button" class="queue-refresh-btn" id="queueRefresh">↻ CHECK AGAIN ♡</button>
+    </section>
+  </div>
+
+  <!-- ส่วน Popup ข้อตกลง -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+    <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <button class="modal-close" id="bookingClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+      <p class="eyebrow">BEFORE BOOKING</p>
+      <h2 id="bookingTitle">สัญญาใจ</h2>
+      <p class="modal-intro">อ่านก่อนจองคิวงานออกแบบน้า</p>
+      <a class="before-booking-contact" href="https://x.com/immycreamsoda" target="_blank" rel="noopener noreferrer">
+        <span class="before-booking-contact-icon" aria-hidden="true"></span>
+        <span><strong>ติดต่อร้าน / สอบถามคิว</strong><small>Twitter / X · @immycreamsoda</small></span>
+      </a>
+
+      <div class="agreement-box" id="agreementBox">
+        <!-- รายละเอียดข้อตกลงถูกสร้างจากตัวแปรใน main.js เพื่อให้แก้ไขง่าย -->
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="acceptBooking" type="button">ยอมรับข้อตกลง</button>
+        <button class="btn btn-outline" id="cancelBooking" type="button">ยกเลิก</button>
+      </div>
+      <p class="modal-note">Google Forms จะเปิดเมื่อกดยอมรับข้อตกลงเท่านั้น</p>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const modal = document.getElementById("howToBriefModal");
+      const openBtn = document.getElementById("howToBriefOpen");
+      const closeBtn = document.getElementById("howToBriefClose");
+      const doneBtn = document.getElementById("howToBriefDone");
+      if (!modal || !openBtn) return;
+      const openHowToBrief = () => { modal.classList.add("is-open"); modal.setAttribute("aria-hidden","false"); document.body.classList.add("modal-open"); };
+      const closeHowToBrief = () => { modal.classList.remove("is-open"); modal.setAttribute("aria-hidden","true"); document.body.classList.remove("modal-open"); };
+      openBtn.addEventListener("click",openHowToBrief);
+
+      const gallery = document.getElementById("characterGalleryModal");
+      const galleryOpen = document.getElementById("characterGalleryOpen");
+      const galleryClose = document.getElementById("characterGalleryClose");
+      const galleryDone = document.getElementById("characterGalleryDone");
+      const closeGallery = () => {
+        if (!gallery) return;
+        gallery.classList.remove("is-open");
+        gallery.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("modal-open");
+      };
+      const openGallery = () => {
+        if (!gallery) return;
+        gallery.classList.add("is-open");
+        gallery.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+      };
+      galleryOpen?.addEventListener("click", openGallery);
+      galleryClose?.addEventListener("click", closeGallery);
+      galleryDone?.addEventListener("click", closeGallery);
+      gallery?.addEventListener("click", (event) => {
+        if (event.target === gallery) closeGallery();
+      });
+
+      const copyButton = document.getElementById("copyBriefTemplate");
+      const templateText = document.getElementById("briefTemplateText");
+      copyButton?.addEventListener("click", async () => {
+        if (!templateText) return;
+        const text = templateText.innerText;
+        try {
+          await navigator.clipboard.writeText(text);
+          copyButton.textContent = "คัดลอกแล้ว ✓";
+          window.setTimeout(() => { copyButton.textContent = "คัดลอก TEMPLATE"; }, 1800);
+        } catch (error) {
+          copyButton.textContent = "คัดลอกไม่สำเร็จ";
+        }
+      });
+
+      closeBtn?.addEventListener("click",closeHowToBrief);
+      doneBtn?.addEventListener("click",closeHowToBrief);
+      modal.addEventListener("click",(event)=>{ if(event.target===modal) closeHowToBrief(); });
+      document.addEventListener("keydown",(event)=>{ if(event.key==="Escape") { if(modal.classList.contains("is-open")) closeHowToBrief(); closeGallery(); } });
+    })();
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
