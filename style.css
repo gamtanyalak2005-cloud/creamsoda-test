@@ -4482,3 +4482,173 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
   .mascot-artboard { min-height:265px; }
   .app-file { display:none; }
 }
+
+
+/* =========================================================
+   HEADER + HERO REFINEMENTS — desktop / mobile
+   ========================================================= */
+
+/* Desktop: logo stays on the left, navigation takes the middle. */
+@media (min-width: 721px) {
+  .site-header .nav-wrap {
+    position: relative;
+    min-height: 104px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 26px;
+    padding: 10px 145px 10px 0;
+  }
+
+  .site-header .brand {
+    position: static;
+    flex: 0 0 118px;
+    width: 118px;
+    height: 82px;
+    min-width: 0;
+    transform: none;
+    justify-content: flex-start;
+  }
+
+  .site-header .brand-logo {
+    width: 118px;
+    height: 118px;
+    max-width: 118px;
+    max-height: 118px;
+    object-fit: contain;
+    object-position: left center;
+  }
+
+  .site-header .main-nav {
+    flex: 1 1 auto;
+    width: auto;
+    margin: 0;
+    justify-content: center;
+    align-content: center;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+
+  .site-header .header-actions {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+
+/* Mobile: keep logo centered as before, with controls at the sides. */
+@media (max-width: 720px) {
+  .site-header .nav-wrap {
+    position: relative;
+    min-height: 91px;
+    padding: 7px 58px 9px;
+    justify-content: center;
+  }
+
+  .site-header .brand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 82px;
+    height: 82px;
+    min-width: 0;
+    transform: translate(-50%, -50%);
+    justify-content: center;
+  }
+
+  .site-header .brand-logo {
+    width: 82px;
+    height: 82px;
+    max-width: 82px;
+    max-height: 82px;
+    object-position: center;
+  }
+}
+
+/* Make the design preview noticeably larger without breaking the grid. */
+@media (min-width: 961px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+    gap: 48px;
+  }
+
+  .hero-card {
+    width: min(100%, 560px);
+    aspect-ratio: 1 / 1;
+  }
+
+  .hero-mascot-card {
+    min-height: 520px;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 960px) {
+  .hero-card {
+    width: min(100%, 520px);
+  }
+
+  .hero-mascot-card {
+    min-height: 480px;
+  }
+}
+
+/* SVG toolbar icons */
+.design-toolbar {
+  width: 40px;
+  gap: 8px;
+  padding: 10px 0;
+}
+
+.design-toolbar span {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+}
+
+.design-toolbar span img {
+  display: block;
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.design-toolbar .tool-active {
+  background: #fce3ef;
+}
+
+@media (max-width: 520px) {
+  .hero-mascot-card {
+    min-height: 390px;
+  }
+
+  .design-toolbar {
+    width: 34px;
+    gap: 7px;
+  }
+
+  .design-toolbar span {
+    width: 25px;
+    height: 25px;
+    flex-basis: 25px;
+  }
+
+  .design-toolbar span img {
+    width: 17px;
+    height: 17px;
+  }
+
+  .design-workspace {
+    left: 43px;
+    right: 82px;
+  }
+
+  .design-layers {
+    width: 68px;
+    right: 6px;
+  }
+}
