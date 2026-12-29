@@ -4438,7 +4438,7 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
 .app-window-btns i { width:7px; height:7px; border-radius:50%; background:#f5bfd5; }
 .app-window-btns i:nth-child(2) { background:#f6df9c; }
 .app-window-btns i:nth-child(3) { background:#b9dfcf; }
-.design-toolbar { position:absolute; z-index:9; top:48px; left:9px; bottom:34px; width:32px; display:flex; flex-direction:column; align-items:center; gap:10px; padding:9px 0; border:1px solid #e9dfea; border-radius:9px; background:rgba(255,255,255,.96); color:#a58db3; font-size:14px; }
+.design-toolbar { position:absolute; z-index:9; top:48px; left:12px; bottom:34px; width:32px; display:flex; flex-direction:column; align-items:center; gap:16px; padding:9px 0; border:1px solid #e9dfea; border-radius:9px; background:rgba(255,255,255,.96); color:#a58db3; font-size:14px; }
 .design-toolbar span { width:23px; height:23px; display:grid; place-items:center; border-radius:5px; }
 .design-toolbar .tool-active { background:#fce3ef; color:#cb83a6; }
 .design-workspace { position:absolute; z-index:2; top:49px; left:49px; right:101px; bottom:34px; display:grid; place-items:center; }
@@ -4597,7 +4597,7 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
 /* SVG toolbar icons */
 .design-toolbar {
   width: 40px;
-  gap: 8px;
+  gap: 12px;
   padding: 10px 0;
 }
 
@@ -4643,7 +4643,7 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
   }
 
   .design-workspace {
-    left: 43px;
+    left: 48px;
     right: 82px;
   }
 
