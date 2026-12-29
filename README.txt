@@ -1,14 +1,15 @@
-CREAM S♡︎DA — SWEET PLANNER REDESIGN V3
+Cream s♡︎da Design - Hero Graphic App Update
 
-This version includes a full-screen animated intro before the homepage, with floating bows, stars, hearts and a paper-style welcome panel. Click OPEN MY PLANNER to animate into the site.
-
-Upload these files to the ROOT of the creamsoda-test GitHub repository:
-- index.html
+Included:
+- index.html (updated hero card with graphic-design-app interface)
+- style.css (original stylesheet plus new hero interface styles)
+- main.js
 - customer-work.html
 - working-process.html
-- style.css
-- main.js
+- images/mascot.webp
+- images/star1.png to images/star4.png (transparent pastel star decorations)
 
-Keep and upload the existing images/ folder from your original site to the same root. The images folder is not included in this ZIP because it was not available in the supplied files.
+Important:
+The original project also references other portfolio, logo, and customer-work images that were not included in the uploaded files for this update. Copy your existing image assets into the images/ folder to restore those pictures. Keep the filenames referenced in the HTML unchanged.
 
-Do not upload this test version to the production repository.
+Open index.html to preview. Keep all files in this folder structure when uploading to your hosting provider.

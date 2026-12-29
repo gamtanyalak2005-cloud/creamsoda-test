@@ -4417,45 +4417,68 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
   }
 }
 
-/* PNG DECORATIONS */
 
-.mascot-decor {
-  position: absolute;
-  z-index: 4;
-  animation: mascotFloat 3s ease-in-out infinite;
+/* ======================================
+   CREAM S♡︎DA — GRAPHIC APP HERO CARD
+====================================== */
+.hero-card { transform: none !important; overflow: visible; }
+.hero-mascot-card {
+  position: relative; isolation: isolate; overflow: hidden;
+  width: 100%; height: 100%; min-height: 420px;
+  border: 1px solid #e8d9eb; border-radius: 18px;
+  background: #eaf2f8;
+  background-image: linear-gradient(rgba(190,207,224,.28) 1px, transparent 1px), linear-gradient(90deg, rgba(190,207,224,.28) 1px, transparent 1px);
+  background-size: 18px 18px;
+  box-shadow: 0 18px 45px rgba(130,145,180,.16), inset 0 0 0 4px rgba(255,255,255,.65);
 }
-
-.mascot-decor img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
+.design-app-topbar { position:absolute; z-index:10; inset:0 0 auto; height:38px; display:flex; align-items:center; gap:9px; padding:0 12px; background:rgba(255,255,255,.97); border-bottom:1px solid #eadfeb; color:#987da7; font-size:8px; font-weight:900; letter-spacing:.09em; }
+.app-logo { color:#e99abd; font-size:17px; }
+.app-file { margin-left:8px; color:#b6a9bd; font-weight:500; letter-spacing:0; }
+.app-window-btns { margin-left:auto; display:flex; gap:5px; }
+.app-window-btns i { width:7px; height:7px; border-radius:50%; background:#f5bfd5; }
+.app-window-btns i:nth-child(2) { background:#f6df9c; }
+.app-window-btns i:nth-child(3) { background:#b9dfcf; }
+.design-toolbar { position:absolute; z-index:9; top:48px; left:9px; bottom:34px; width:32px; display:flex; flex-direction:column; align-items:center; gap:10px; padding:9px 0; border:1px solid #e9dfea; border-radius:9px; background:rgba(255,255,255,.96); color:#a58db3; font-size:14px; }
+.design-toolbar span { width:23px; height:23px; display:grid; place-items:center; border-radius:5px; }
+.design-toolbar .tool-active { background:#fce3ef; color:#cb83a6; }
+.design-workspace { position:absolute; z-index:2; top:49px; left:49px; right:101px; bottom:34px; display:grid; place-items:center; }
+.workspace-ruler { position:absolute; top:0; left:4px; right:4px; height:14px; color:#a9a2b6; font-size:6px; letter-spacing:.06em; }
+.mascot-artboard { position:relative; width:min(100%, 270px); height:calc(100% - 25px); min-height:290px; max-height:365px; overflow:hidden; display:flex; align-items:center; justify-content:center; border:1px solid #e8dce9; border-radius:3px; background:radial-gradient(circle at 50% 38%, #fff 0, #fff9fc 48%, #f7effb 100%); box-shadow:0 5px 16px rgba(130,120,160,.13); }
+.artboard-label { position:absolute; top:7px; left:8px; z-index:5; color:#b5a2bb; font-size:6px; letter-spacing:.12em; }
+.mascot-cloud { position:absolute; width:80%; height:58%; border-radius:50%; background:#dff5fb; opacity:.8; filter:blur(2px); }
+.mascot-character { position:absolute; z-index:3; width:83%; height:78%; top:8%; display:flex; align-items:center; justify-content:center; animation:mascotFloat 3.5s ease-in-out infinite; }
+.mascot-character img { width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 9px 7px rgba(110,165,190,.14)); }
+@keyframes mascotFloat { 0%,100% { transform:translateY(0) rotate(-1deg); } 50% { transform:translateY(-8px) rotate(1deg); } }
+.mascot-decor { position:absolute; z-index:4; animation:mascotFloat 3s ease-in-out infinite; }
+.mascot-decor img { width:100%; height:100%; object-fit:contain; display:block; }
+.decor-star1 { width:34px; top:18%; left:8%; }
+.decor-star2 { width:40px; top:22%; right:8%; animation-delay:.5s; }
+.decor-star3 { width:28px; bottom:29%; left:8%; animation-delay:1s; }
+.decor-star4 { width:31px; bottom:31%; right:8%; animation-delay:1.3s; }
+.mascot-tag { position:absolute; z-index:5; padding:5px 10px; border:1px solid white; border-radius:30px; font-size:7px; font-weight:900; letter-spacing:.08em; box-shadow:0 3px 8px rgba(120,160,190,.12); }
+.tag-left { left:5%; bottom:20%; background:#ffdce9; color:#c77f9f; transform:rotate(-8deg); }
+.tag-right { right:5%; bottom:27%; background:#fff3bd; color:#ad984e; transform:rotate(7deg); }
+.mascot-bottom { position:absolute; z-index:5; bottom:8px; left:0; width:100%; display:flex; flex-direction:column; align-items:center; text-align:center; line-height:1.35; }
+.mascot-caption { color:#86b9d1; font-size:6px; font-weight:900; letter-spacing:.13em; }
+.mascot-bottom strong { color:#e89cbd; font-size:14px; }
+.mascot-bottom small { color:#9bbacb; font-size:6px; letter-spacing:.1em; }
+.design-layers { position:absolute; z-index:9; top:49px; right:8px; bottom:34px; width:83px; padding:9px 7px; overflow:hidden; border:1px solid #e9dfea; border-radius:9px; background:rgba(255,255,255,.96); display:flex; flex-direction:column; gap:7px; color:#a78cb4; font-size:7px; }
+.panel-title { margin-top:2px; padding-bottom:5px; border-bottom:1px solid #f1e5ee; color:#d38eae; font-size:7px; font-weight:900; letter-spacing:.1em; }
+.design-layers small { color:#aaa0b3; font-size:7px; }
+.property-line { padding:4px; border:1px solid #eee6f0; border-radius:4px; color:#9d91a8; font-size:6px; }
+.layer-row { padding:5px 3px; border-radius:4px; color:#9d91a8; font-size:6px; white-space:nowrap; }
+.layer-row.selected { background:#fce8f1; color:#c47fa1; }
+.color-palette { display:flex; flex-wrap:wrap; gap:4px; }
+.color-palette i { width:13px; height:13px; border-radius:4px; background:#ffc9df; }
+.color-palette i:nth-child(2) { background:#b9e9f3; }
+.color-palette i:nth-child(3) { background:#d9c5f2; }
+.color-palette i:nth-child(4) { background:#fff0ad; }
+.design-status { position:absolute; z-index:10; inset:auto 0 0; height:25px; display:flex; align-items:center; justify-content:space-around; background:rgba(255,255,255,.97); border-top:1px solid #eadfeb; color:#a99bb1; font-size:6px; letter-spacing:.05em; }
+.design-status .status-ready { color:#8bbfa9; }
+@media (max-width:520px) {
+  .hero-mascot-card { min-height:360px; }
+  .design-workspace { left:43px; right:88px; }
+  .design-layers { width:72px; right:6px; }
+  .mascot-artboard { min-height:265px; }
+  .app-file { display:none; }
 }
-
-.decor-star1 {
-  width: 48px;
-  top: 23%;
-  left: 8%;
-}
-
-.decor-star2 {
-  width: 55px;
-  top: 25%;
-  right: 8%;
-  animation-delay: .5s;
-}
-
-.decor-star3 {
-  width: 38px;
-  bottom: 32%;
-  left: 7%;
-  animation-delay: 1s;
-}
-
-.decor-star4 {
-  width: 42px;
-  bottom: 35%;
-  right: 8%;
-  animation-delay: 1.3s;
-}
-
