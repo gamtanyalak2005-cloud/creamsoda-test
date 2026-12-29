@@ -4416,3 +4416,46 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
     height: 27px;
   }
 }
+
+/* PNG DECORATIONS */
+
+.mascot-decor {
+  position: absolute;
+  z-index: 4;
+  animation: mascotFloat 3s ease-in-out infinite;
+}
+
+.mascot-decor img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.decor-star1 {
+  width: 48px;
+  top: 23%;
+  left: 8%;
+}
+
+.decor-star2 {
+  width: 55px;
+  top: 25%;
+  right: 8%;
+  animation-delay: .5s;
+}
+
+.decor-star3 {
+  width: 38px;
+  bottom: 32%;
+  left: 7%;
+  animation-delay: 1s;
+}
+
+.decor-star4 {
+  width: 42px;
+  bottom: 35%;
+  right: 8%;
+  animation-delay: 1.3s;
+}
+
