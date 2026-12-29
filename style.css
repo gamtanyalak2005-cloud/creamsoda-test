@@ -4652,3 +4652,33 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
     right: 6px;
   }
 }
+/* =================================
+   HOW TO BRIEF — SVG ATTACHMENT ICONS
+================================= */
+
+.chat-attachment .attachment-icon {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 7px;
+}
+
+/* SVG icon */
+.chat-attachment .attachment-icon svg {
+    width: 23px;
+    height: 23px;
+    display: block;
+    object-fit: contain;
+}
+
+/* Google Drive */
+.chat-attachment.chat-link .attachment-icon {
+    background: #eaf7ff;
+}
+
+/* Photocard Template */
+.chat-attachment.chat-file .attachment-icon {
+    background: #fff0d8;
+}
