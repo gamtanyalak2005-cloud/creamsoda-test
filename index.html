@@ -101,29 +101,18 @@
   </style>
 
 </head>
-<body>
-
-  <!-- Animated opening screen -->
-  <div class="planner-intro" id="plannerIntro" aria-label="Welcome to Cream s♡︎da" role="dialog" aria-modal="true">
-    <div class="intro-paper-grain"></div>
-    <span class="intro-float float-bow" aria-hidden="true">୨୧</span>
-    <span class="intro-float float-star star-one" aria-hidden="true">✦</span>
-    <span class="intro-float float-star star-two" aria-hidden="true">✧</span>
-    <span class="intro-float float-heart" aria-hidden="true">♡</span>
-    <span class="intro-float float-flower" aria-hidden="true">✿</span>
-    <span class="intro-float float-spark" aria-hidden="true">⋆｡°✩</span>
-    <span class="intro-float float-ribbon" aria-hidden="true">〰</span>
-    <div class="intro-center">
-      <p class="intro-kicker">A LITTLE PLACE MADE WITH LOVE</p>
-      <div class="intro-emblem" aria-hidden="true"><span>♡</span><i>✦</i></div>
-      <p class="intro-script">welcome to</p>
-      <h1 class="intro-logo">Cream <span>s♡︎da</span></h1>
-      <p class="intro-subtitle">my little design world</p>
-      <div class="intro-rule"><span>✿</span><i></i><span>✿</span></div>
-      <button class="intro-enter" id="introEnter" type="button">OPEN MY PLANNER <span>♡</span></button>
-      <p class="intro-footnote">PRINT · MERCH · DIGITAL GRAPHIC</p>
+<body class="has-intro">
+  <!-- Intro / Loading Screen -->
+  <div class="site-intro" id="siteIntro" aria-label="Cream s♡︎da">
+    <div class="site-intro-inner">
+      <div class="intro-logo-stack">
+        <img class="intro-logo intro-logo-a" src="images/logo 2.png" alt="">
+        <img class="intro-logo intro-logo-b" src="images/logo 3.png" alt="">
+      </div>
+      <span class="intro-spark intro-spark-a"></span>
+      <span class="intro-spark intro-spark-b"></span>
+      <p class="site-intro-label">CREAM S♡︎DA</p>
     </div>
-    <div class="intro-bottom-note">PLEASE COME IN & TAKE A LOOK <span>✧</span></div>
   </div>
 
   <!-- ส่วนพื้นหลังดาว Animation -->
@@ -136,7 +125,7 @@
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="brand" href="#home" aria-label="Cream s♡︎da Home">
-      <span class="brand-fallback">Cream <span>s♡︎da</span></span>
+      <img class="brand-logo" src="images/logo 1.png" alt="Cream s♡︎da">
     </a>
 
       <!-- ส่วนเมนูนำทาง -->
@@ -162,6 +151,12 @@
       </div>
     </div>
   </header>
+
+  <!-- Floating contact -->
+  <a class="floating-contact" href="https://x.com/immycreamsoda" target="_blank" rel="noopener noreferrer" aria-label="ติดต่อ Cream s♡︎da ทาง X">
+    <span class="floating-contact-x" aria-hidden="true">𝕏</span>
+    <span class="floating-contact-text">CONTACT</span>
+  </a>
 
   <main>
     <!-- ส่วน Hero -->
@@ -196,6 +191,13 @@
 
         <div class="hero-card">
           <div class="hero-card-inner">
+            <div class="sweet-decor" aria-hidden="true">
+              <img class="sweet-rainbow" src="images/rainbow1.png" alt="">
+              <img class="sweet-star sweet-star-1" src="images/star 1.png" alt="">
+              <img class="sweet-star sweet-star-2" src="images/star 2.png" alt="">
+              <img class="sweet-star sweet-star-3" src="images/star 3.png" alt="">
+              <img class="sweet-star sweet-star-4" src="images/star 4.png" alt="">
+            </div>
             <div class="mini-label">CREAM S♡︎DA</div>
             <div class="hero-orbit orbit-one"></div>
             <div class="hero-orbit orbit-two"></div>
@@ -836,23 +838,6 @@
     </div>
   </div>
 
-
-  <script>
-    (() => {
-      const intro = document.getElementById('plannerIntro');
-      const enter = document.getElementById('introEnter');
-      if (!intro || !enter) return;
-      document.body.classList.add('intro-active');
-      const openSite = () => {
-        if (intro.classList.contains('is-opening')) return;
-        intro.classList.add('is-opening');
-        document.body.classList.remove('intro-active');
-        window.setTimeout(() => { intro.remove(); document.querySelector('.site-header')?.classList.add('header-arrived'); }, 1050);
-      };
-      enter.addEventListener('click', openSite);
-      document.addEventListener('keydown', (event) => { if (event.key === 'Enter' && intro.isConnected) openSite(); });
-    })();
-  </script>
   <script>
     (() => {
       const modal = document.getElementById("howToBriefModal");
@@ -905,6 +890,18 @@
       doneBtn?.addEventListener("click",closeHowToBrief);
       modal.addEventListener("click",(event)=>{ if(event.target===modal) closeHowToBrief(); });
       document.addEventListener("keydown",(event)=>{ if(event.key==="Escape") { if(modal.classList.contains("is-open")) closeHowToBrief(); closeGallery(); } });
+    })();
+  </script>
+  <script>
+    (() => {
+      const intro = document.getElementById("siteIntro");
+      if (!intro) return;
+      const finishIntro = () => {
+        intro.classList.add("is-leaving");
+        document.body.classList.remove("has-intro");
+        window.setTimeout(() => intro.remove(), 900);
+      };
+      window.setTimeout(finishIntro, 2400);
     })();
   </script>
   <script src="main.js"></script>
