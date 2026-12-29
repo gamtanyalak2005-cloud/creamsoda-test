@@ -4597,8 +4597,8 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
 /* SVG toolbar icons */
 .design-toolbar {
   width: 40px;
-  gap: 12px;
-  padding: 10px 0;
+  gap: 20px;
+  padding: 16px 0;
 }
 
 .design-toolbar span {
