@@ -3941,3 +3941,468 @@ body.has-intro{overflow:hidden}.site-intro{position:fixed;inset:0;z-index:9999;d
   .intro-star-1 { left: 1%; }
   .intro-star-2 { right: 1%; }
 }
+/* =========================================================
+   HERO CARD — DREAMY STICKER SHEET
+   Cream s♡︎da
+   ========================================================= */
+
+.hero-sticker-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #ffffff;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 15% 18%, rgba(255, 217, 233, .8) 0 3px, transparent 4px),
+    radial-gradient(circle at 84% 22%, rgba(174, 240, 211, .75) 0 3px, transparent 4px),
+    radial-gradient(circle at 75% 82%, rgba(255, 250, 205, .8) 0 3px, transparent 4px),
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #fffafd 48%,
+      #f7fcff 100%
+    );
+}
+
+/* soft paper texture */
+.hero-sticker-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      120deg,
+      transparent 0%,
+      rgba(255,255,255,.55) 45%,
+      transparent 70%
+    );
+  opacity: .9;
+}
+
+/* -----------------------------------------
+   TOP LABEL
+   ----------------------------------------- */
+
+.sticker-top {
+  position: absolute;
+  top: 25px;
+  left: 27px;
+  right: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  z-index: 8;
+}
+
+.sticker-number {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--pink);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  box-shadow: 0 5px 12px rgba(216, 135, 173, .15);
+}
+
+.sticker-category {
+  padding: 7px 12px;
+  border: 1px solid #dceffc;
+  border-radius: 999px;
+  background: rgba(255,255,255,.9);
+  color: var(--text);
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+/* -----------------------------------------
+   MAIN STICKER
+   ----------------------------------------- */
+
+.main-sticker {
+  position: absolute;
+  left: 50%;
+  top: 49%;
+  width: 63%;
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%) rotate(-3deg);
+  z-index: 4;
+}
+
+.sticker-shadow {
+  position: absolute;
+  inset: 7px -4px -6px 5px;
+  border-radius: 42% 58% 54% 46% / 48% 42% 58% 52%;
+  background: rgba(119, 154, 180, .12);
+  filter: blur(4px);
+}
+
+.sticker-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 3px solid #fff;
+  border-radius: 42% 58% 54% 46% / 48% 42% 58% 52%;
+  background:
+    radial-gradient(circle at 25% 25%, #fff 0 2px, transparent 3px),
+    radial-gradient(circle at 76% 68%, #fff 0 2px, transparent 3px),
+    linear-gradient(145deg, #ffd9e9, #fff0f7 48%, #e9f7ff);
+  box-shadow:
+    0 8px 20px rgba(119,154,180,.12),
+    inset 0 0 0 1px rgba(255,255,255,.8);
+}
+
+.sticker-content::before {
+  content: "✦";
+  position: absolute;
+  top: 16%;
+  right: 18%;
+  color: #fff;
+  font-size: 17px;
+  animation: stickerTwinkle 2.8s ease-in-out infinite;
+}
+
+.sticker-content::after {
+  content: "♡";
+  position: absolute;
+  bottom: 17%;
+  left: 18%;
+  color: rgba(255,255,255,.9);
+  font-size: 18px;
+  animation: stickerFloat 3.5s ease-in-out infinite;
+}
+
+.sticker-small {
+  margin-bottom: 8px;
+  color: #9cb8c9;
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.sticker-logo-text {
+  color: #779ab4;
+  font-family: "Nunito", "Noto Sans Thai", sans-serif;
+  font-size: clamp(31px, 5vw, 50px);
+  font-weight: 900;
+  line-height: .82;
+  letter-spacing: -.07em;
+  text-align: center;
+}
+
+.sticker-logo-text strong {
+  color: #e89abd;
+}
+
+.sticker-jp {
+  margin-top: 12px;
+  color: #a7a3ad;
+  font-size: 8px;
+  letter-spacing: .12em;
+}
+
+/* -----------------------------------------
+   MINI STICKERS
+   ----------------------------------------- */
+
+.mini-sticker {
+  position: absolute;
+  z-index: 7;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 3px solid #fff;
+  border-radius: 47% 53% 50% 50% / 55% 46% 54% 45%;
+  box-shadow: 0 7px 18px rgba(119,154,180,.13);
+  text-align: center;
+}
+
+.mini-sticker span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.mini-sticker small {
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+
+.mini-sticker-pink {
+  left: 10%;
+  bottom: 21%;
+  background: #ffd9e9;
+  color: #d989ae;
+  transform: rotate(-11deg);
+  animation: stickerFloat 4.5s ease-in-out infinite;
+}
+
+.mini-sticker-yellow {
+  right: 9%;
+  bottom: 28%;
+  background: #fffacd;
+  color: #d5bd68;
+  transform: rotate(10deg);
+  animation: stickerFloat 4s ease-in-out infinite .7s;
+}
+
+.mini-sticker-blue {
+  right: 13%;
+  top: 30%;
+  width: 62px;
+  height: 62px;
+  background: #abdeff;
+  color: #6da4c4;
+  transform: rotate(8deg);
+  animation: stickerFloat 4.8s ease-in-out infinite 1.2s;
+}
+
+/* -----------------------------------------
+   BOTTOM LABEL
+   ----------------------------------------- */
+
+.sticker-bottom {
+  position: absolute;
+  left: 27px;
+  right: 27px;
+  bottom: 24px;
+  z-index: 8;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.sticker-bottom strong {
+  display: block;
+  color: #779ab4;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .04em;
+}
+
+.sticker-bottom span {
+  display: block;
+  margin-top: 3px;
+  color: #a9b7c0;
+  font-size: 7px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.sticker-year {
+  color: #d889ad;
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: -.04em;
+}
+
+/* -----------------------------------------
+   FLOATING DECOR
+   ----------------------------------------- */
+
+.floating-spark,
+.floating-heart {
+  position: absolute;
+  z-index: 8;
+  pointer-events: none;
+}
+
+.floating-spark {
+  color: #f0b2cf;
+  font-size: 20px;
+  animation: stickerTwinkle 3s ease-in-out infinite;
+}
+
+.spark-1 {
+  left: 18%;
+  top: 22%;
+}
+
+.spark-2 {
+  right: 25%;
+  bottom: 16%;
+  color: #9ed6ef;
+  font-size: 15px;
+  animation-delay: 1.1s;
+}
+
+.floating-heart {
+  left: 27%;
+  top: 30%;
+  color: #f0b1ce;
+  font-size: 14px;
+  animation: stickerFloat 3.8s ease-in-out infinite;
+}
+
+/* -----------------------------------------
+   EXISTING STAR FILES
+   ----------------------------------------- */
+
+.hero-sticker-card .sweet-decor {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.hero-sticker-card .sweet-star {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  animation: stickerTwinkle 3.5s ease-in-out infinite;
+}
+
+.hero-sticker-card .sweet-star-1 {
+  left: 7%;
+  top: 11%;
+  animation-delay: .2s;
+}
+
+.hero-sticker-card .sweet-star-2 {
+  right: 8%;
+  top: 12%;
+  width: 27px;
+  height: 27px;
+  animation-delay: .8s;
+}
+
+.hero-sticker-card .sweet-star-3 {
+  left: 9%;
+  bottom: 7%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 1.3s;
+}
+
+.hero-sticker-card .sweet-star-4 {
+  right: 25%;
+  bottom: 7%;
+  width: 31px;
+  height: 31px;
+  animation-delay: 1.8s;
+}
+
+/* -----------------------------------------
+   ANIMATION
+   ----------------------------------------- */
+
+@keyframes stickerFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
+@keyframes stickerTwinkle {
+  0%, 100% {
+    opacity: .65;
+    transform: scale(.88);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+/* -----------------------------------------
+   MOBILE
+   ----------------------------------------- */
+
+@media (max-width: 460px) {
+
+  .hero-sticker-card {
+    border-radius: 22px;
+  }
+
+  .sticker-top {
+    top: 18px;
+    left: 20px;
+    right: 20px;
+  }
+
+  .sticker-category {
+    font-size: 6px;
+    padding: 6px 9px;
+  }
+
+  .sticker-number {
+    width: 30px;
+    height: 30px;
+    font-size: 9px;
+  }
+
+  .main-sticker {
+    width: 65%;
+    top: 48%;
+  }
+
+  .sticker-logo-text {
+    font-size: 31px;
+  }
+
+  .sticker-jp {
+    font-size: 7px;
+  }
+
+  .mini-sticker {
+    width: 58px;
+    height: 58px;
+  }
+
+  .mini-sticker-blue {
+    width: 52px;
+    height: 52px;
+  }
+
+  .mini-sticker span {
+    font-size: 15px;
+  }
+
+  .mini-sticker small {
+    font-size: 6px;
+  }
+
+  .sticker-bottom {
+    left: 20px;
+    right: 20px;
+    bottom: 19px;
+  }
+
+  .sticker-bottom strong {
+    font-size: 9px;
+  }
+
+  .sticker-bottom span {
+    font-size: 6px;
+  }
+
+  .sticker-year {
+    font-size: 15px;
+  }
+
+  .hero-sticker-card .sweet-star {
+    width: 27px;
+    height: 27px;
+  }
+}
